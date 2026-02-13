@@ -1,0 +1,47 @@
+# =====================
+# Build directories
+# =====================
+bin/
+obj/
+publish/
+
+# =====================
+# Visual Studio / Rider
+# =====================
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# =====================
+# Logs
+# =====================
+*.log
+
+# =====================
+# OS files
+# =====================
+.DS_Store
+Thumbs.db
+
+# =====================
+# App settings / secrets
+# =====================
+appsettings.json
+*.pfx
+*.key
+*.pem
+
+# =====================
+# JetBrains Rider
+# =====================
+.idea/
+*.sln.iml
+
+# =====================
+# Backup / temporary files
+# =====================
+*~ 
+*.tmp
+*.swp
